@@ -1,0 +1,3 @@
+/core/      @gcdste-mini-nmap/coeur-du-scan
+/services/  @gcdste-mini-nmap/detection-de-services
+/output/    @gcdste-mini-nmap/interface-cli-et-sorties
